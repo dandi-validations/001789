@@ -1,0 +1,178 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:13:54,652 [    INFO] Validating 149 files
+2026-12-25 14:14:08,257 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:08,414 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:08,419 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:09,074 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:09,075 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:09,116 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:09,360 [    INFO] [1/149] sub-rat-14Mar23/sub-rat-14Mar23_ses-D_icephys.nwb: OK
+2026-12-25 14:14:09,381 [    INFO] [2/149] sub-rat-30Mar23/sub-rat-30Mar23_ses-F_icephys.nwb: OK
+2026-12-25 14:14:09,827 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:09,828 [    INFO] [3/149] sub-rat-14Mar23/sub-rat-14Mar23_ses-H_icephys.nwb: OK
+2026-12-25 14:14:09,894 [    INFO] [4/149] sub-rat-31Jan18/sub-rat-31Jan18_ses-D_icephys.nwb: OK
+2026-12-25 14:14:10,092 [    INFO] [5/149] sub-rat-06Jul22/sub-rat-06Jul22_ses-E_icephys.nwb: OK
+2026-12-25 14:14:10,287 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:10,672 [    INFO] [6/149] sub-rat-13Dec22/sub-rat-13Dec22_ses-A_icephys.nwb: OK
+2026-12-25 14:14:11,961 [    INFO] [7/149] sub-rat-10Jun22/sub-rat-10Jun22_ses-D_icephys.nwb: OK
+2026-12-25 14:14:12,535 [    INFO] [8/149] sub-rat-21Jul22/sub-rat-21Jul22_ses-D_icephys.nwb: OK
+2026-12-25 14:14:12,794 [    INFO] [9/149] sub-rat-27May21/sub-rat-27May21_ses-J_icephys.nwb: OK
+2026-12-25 14:14:12,885 [    INFO] [10/149] sub-rat-27Aug25/sub-rat-27Aug25_ses-E_icephys.nwb: OK
+2026-12-25 14:14:15,108 [    INFO] [11/149] sub-rat-26Aug22/sub-rat-26Aug22_ses-F_icephys.nwb: OK
+2026-12-25 14:14:16,012 [    INFO] [12/149] sub-rat-06Sep16/sub-rat-06Sep16_ses-E_obj-1dh5f21_icephys.nwb: OK
+2026-12-25 14:14:17,596 [    INFO] [13/149] sub-rat-01Sep22/sub-rat-01Sep22_ses-A_icephys.nwb: OK
+2026-12-25 14:14:17,885 [    INFO] [14/149] sub-rat-15Jul22/sub-rat-15Jul22_ses-A_icephys.nwb: OK
+2026-12-25 14:14:18,618 [    INFO] [15/149] sub-rat-15Jul22/sub-rat-15Jul22_ses-E_icephys.nwb: OK
+2026-12-25 14:14:18,625 [    INFO] [16/149] sub-rat-18May23/sub-rat-18May23_ses-H_icephys.nwb: OK
+2026-12-25 14:14:18,809 [    INFO] [17/149] sub-rat-17Aug22/sub-rat-17Aug22_ses-E_icephys.nwb: OK
+2026-12-25 14:14:19,272 [    INFO] [18/149] sub-rat-18May23/sub-rat-18May23_ses-A_icephys.nwb: OK
+2026-12-25 14:14:19,622 [    INFO] [19/149] sub-rat-17Aug22/sub-rat-17Aug22_ses-G_icephys.nwb: OK
+2026-12-25 14:14:19,739 [    INFO] [20/149] sub-rat-06Sep16/sub-rat-06Sep16_ses-E_obj-dfuam8_icephys.nwb: OK
+2026-12-25 14:14:23,068 [    INFO] [21/149] sub-rat-08Aug23/sub-rat-08Aug23_ses-E_icephys.nwb: OK
+2026-12-25 14:14:23,452 [    INFO] [22/149] sub-rat-08Aug23/sub-rat-08Aug23_ses-D_icephys.nwb: OK
+2026-12-25 14:14:23,534 [    INFO] [23/149] sub-rat-08Aug23/sub-rat-08Aug23_ses-C_icephys.nwb: OK
+2026-12-25 14:14:23,601 [    INFO] [24/149] sub-rat-01Jul22/sub-rat-01Jul22_ses-D_icephys.nwb: OK
+2026-12-25 14:14:23,661 [    INFO] [25/149] sub-rat-05Apr24/sub-rat-05Apr24_ses-B_icephys.nwb: OK
+2026-12-25 14:14:23,677 [    INFO] [26/149] sub-rat-01Jul22/sub-rat-01Jul22_ses-I_icephys.nwb: OK
+2026-12-25 14:14:23,728 [    INFO] [27/149] sub-rat-08Jun22/sub-rat-08Jun22_ses-J_icephys.nwb: OK
+2026-12-25 14:14:25,884 [    INFO] [28/149] sub-rat-24Apr23/sub-rat-24Apr23_ses-C_icephys.nwb: OK
+2026-12-25 14:14:26,275 [    INFO] [29/149] sub-rat-03Jun21/sub-rat-03Jun21_ses-L_icephys.nwb: OK
+2026-12-25 14:14:29,106 [    INFO] [30/149] sub-rat-09Mar23/sub-rat-09Mar23_ses-D_icephys.nwb: OK
+2026-12-25 14:14:29,944 [    INFO] [31/149] sub-rat-03Jun21/sub-rat-03Jun21_ses-K_icephys.nwb: OK
+2026-12-25 14:14:30,157 [    INFO] [32/149] sub-rat-08May23/sub-rat-08May23_ses-E_icephys.nwb: OK
+2026-12-25 14:14:30,294 [    INFO] [33/149] sub-rat-03Jun21/sub-rat-03Jun21_ses-G_icephys.nwb: OK
+2026-12-25 14:14:30,364 [    INFO] [34/149] sub-rat-05Feb18/sub-rat-05Feb18_ses-D_icephys.nwb: OK
+2026-12-25 14:14:30,423 [    INFO] [35/149] sub-rat-08May23/sub-rat-08May23_ses-D_icephys.nwb: OK
+2026-12-25 14:14:30,423 [    INFO] [36/149] sub-rat-03Jun21/sub-rat-03Jun21_ses-D_icephys.nwb: OK
+2026-12-25 14:14:30,516 [    INFO] [37/149] sub-rat-28Jun21/sub-rat-28Jun21_ses-G_icephys.nwb: OK
+2026-12-25 14:14:32,252 [    INFO] [38/149] sub-rat-25Jul22/sub-rat-25Jul22_ses-D_icephys.nwb: OK
+2026-12-25 14:14:32,878 [    INFO] [39/149] sub-rat-25Jul22/sub-rat-25Jul22_ses-B_icephys.nwb: OK
+2026-12-25 14:14:33,967 [    INFO] [40/149] sub-rat-22Jul16/sub-rat-22Jul16_ses-E_obj-1la4i10_icephys.nwb: OK
+2026-12-25 14:14:34,289 [    INFO] [41/149] sub-rat-28May21/sub-rat-28May21_ses-E_icephys.nwb: OK
+2026-12-25 14:14:34,392 [    INFO] [42/149] sub-rat-05May22/sub-rat-05May22_ses-I_icephys.nwb: OK
+2026-12-25 14:14:34,402 [    INFO] [43/149] sub-rat-19Nov24/sub-rat-19Nov24_ses-H_icephys.nwb: OK
+2026-12-25 14:14:35,477 [    INFO] [44/149] sub-rat-19Nov24/sub-rat-19Nov24_ses-F_icephys.nwb: OK
+2026-12-25 14:14:36,011 [    INFO] [45/149] sub-rat-25Aug22/sub-rat-25Aug22_ses-I_icephys.nwb: OK
+2026-12-25 14:14:36,115 [    INFO] [46/149] sub-rat-05May22/sub-rat-05May22_ses-A_icephys.nwb: OK
+2026-12-25 14:14:37,447 [    INFO] [47/149] sub-rat-26May21/sub-rat-26May21_ses-E_icephys.nwb: OK
+2026-12-25 14:14:38,450 [    INFO] [48/149] sub-rat-22Jul16/sub-rat-22Jul16_ses-E_obj-17xmhtg_icephys.nwb: OK
+2026-12-25 14:14:38,847 [    INFO] [49/149] sub-rat-15Apr24/sub-rat-15Apr24_ses-C_icephys.nwb: OK
+2026-12-25 14:14:38,914 [    INFO] [50/149] sub-rat-15Apr24/sub-rat-15Apr24_ses-B_icephys.nwb: OK
+2026-12-25 14:14:41,135 [    INFO] [51/149] sub-rat-30Jun22/sub-rat-30Jun22_ses-B_icephys.nwb: OK
+2026-12-25 14:14:41,211 [    INFO] [52/149] sub-rat-30Jun22/sub-rat-30Jun22_ses-F_icephys.nwb: OK
+2026-12-25 14:14:41,644 [    INFO] [53/149] sub-rat-10Jun13/sub-rat-10Jun13_ses-A_icephys.nwb: OK
+2026-12-25 14:14:42,344 [    INFO] [54/149] sub-rat-27Mar23/sub-rat-27Mar23_ses-G_icephys.nwb: OK
+2026-12-25 14:14:42,974 [    INFO] [55/149] sub-rat-07Sep22/sub-rat-07Sep22_ses-D_icephys.nwb: OK
+2026-12-25 14:14:44,468 [    INFO] [56/149] sub-rat-07Jun22/sub-rat-07Jun22_ses-G_icephys.nwb: OK
+2026-12-25 14:14:44,747 [    INFO] [57/149] sub-rat-07Jun22/sub-rat-07Jun22_ses-F_icephys.nwb: OK
+2026-12-25 14:14:44,763 [    INFO] [58/149] sub-rat-23Jun16/sub-rat-23Jun16_ses-E_obj-178y4if_icephys.nwb: OK
+2026-12-25 14:14:45,382 [    INFO] [59/149] sub-rat-18Apr23/sub-rat-18Apr23_ses-H_icephys.nwb: OK
+2026-12-25 14:14:46,148 [    INFO] [60/149] sub-rat-12May23/sub-rat-12May23_ses-D_icephys.nwb: OK
+2026-12-25 14:14:47,358 [    INFO] [61/149] sub-rat-02Sep22/sub-rat-02Sep22_ses-A_icephys.nwb: OK
+2026-12-25 14:14:47,376 [    INFO] [62/149] sub-rat-11Aug22/sub-rat-11Aug22_ses-G_icephys.nwb: OK
+2026-12-25 14:14:47,378 [    INFO] [63/149] sub-rat-11Aug22/sub-rat-11Aug22_ses-B_icephys.nwb: OK
+2026-12-25 14:14:47,592 [    INFO] [64/149] sub-rat-27Jul22/sub-rat-27Jul22_ses-C_icephys.nwb: OK
+2026-12-25 14:14:47,632 [    INFO] [65/149] sub-rat-12May23/sub-rat-12May23_ses-B_icephys.nwb: OK
+2026-12-25 14:14:48,906 [    INFO] [66/149] sub-rat-27Jul22/sub-rat-27Jul22_ses-D_icephys.nwb: OK
+2026-12-25 14:14:50,124 [    INFO] [67/149] sub-rat-27Jul22/sub-rat-27Jul22_ses-B_icephys.nwb: OK
+2026-12-25 14:14:51,575 [    INFO] [68/149] sub-rat-19Jul23/sub-rat-19Jul23_ses-C_icephys.nwb: OK
+2026-12-25 14:14:53,759 [    INFO] [69/149] sub-rat-23Jun16/sub-rat-23Jun16_ses-E_obj-3pxrc1_icephys.nwb: OK
+2026-12-25 14:14:57,102 [    INFO] [70/149] sub-rat-13Oct16/sub-rat-13Oct16_ses-B_icephys.nwb: OK
+2026-12-25 14:14:57,816 [    INFO] [71/149] sub-rat-30May23/sub-rat-30May23_ses-E_icephys.nwb: OK
+2026-12-25 14:14:58,091 [    INFO] [72/149] sub-rat-08Jul16/sub-rat-08Jul16_ses-A_obj-1ecba6d_icephys.nwb: OK
+2026-12-25 14:14:58,195 [    INFO] [73/149] sub-rat-25Oct22/sub-rat-25Oct22_ses-D_icephys.nwb: OK
+2026-12-25 14:14:58,876 [    INFO] [74/149] sub-rat-10Aug16/sub-rat-10Aug16_ses-A_obj-ggwr56_icephys.nwb: OK
+2026-12-25 14:14:59,348 [    INFO] [75/149] sub-rat-16Dec24/sub-rat-16Dec24_ses-D_icephys.nwb: OK
+2026-12-25 14:15:00,114 [    INFO] [76/149] sub-rat-08Jul16/sub-rat-08Jul16_ses-A_obj-18tgohv_icephys.nwb: OK
+2026-12-25 14:15:01,102 [    INFO] [77/149] sub-rat-20Jul23/sub-rat-20Jul23_ses-E_icephys.nwb: OK
+2026-12-25 14:15:03,395 [    INFO] [78/149] sub-rat-10Aug16/sub-rat-10Aug16_ses-A_obj-4zzyq6_icephys.nwb: OK
+2026-12-25 14:15:03,806 [    INFO] [79/149] sub-rat-16Aug22/sub-rat-16Aug22_ses-F_icephys.nwb: OK
+2026-12-25 14:15:04,098 [    INFO] [80/149] sub-rat-16Aug22/sub-rat-16Aug22_ses-B_icephys.nwb: OK
+2026-12-25 14:15:04,256 [    INFO] [81/149] sub-rat-20Jul23/sub-rat-20Jul23_ses-C_icephys.nwb: OK
+2026-12-25 14:15:04,369 [    INFO] [82/149] sub-rat-20Jul23/sub-rat-20Jul23_ses-A_icephys.nwb: OK
+2026-12-25 14:15:04,943 [    INFO] [83/149] sub-rat-16Aug22/sub-rat-16Aug22_ses-H_icephys.nwb: OK
+2026-12-25 14:15:06,755 [    INFO] [84/149] sub-rat-18Aug22/sub-rat-18Aug22_ses-C_icephys.nwb: OK
+2026-12-25 14:15:07,538 [    INFO] [85/149] sub-rat-16Aug22/sub-rat-16Aug22_ses-A_icephys.nwb: OK
+2026-12-25 14:15:07,925 [    INFO] [86/149] sub-rat-17Jun21/sub-rat-17Jun21_ses-H_icephys.nwb: OK
+2026-12-25 14:15:08,873 [    INFO] [87/149] sub-rat-12Apr23/sub-rat-12Apr23_ses-A_icephys.nwb: OK
+2026-12-25 14:15:09,094 [    INFO] [88/149] sub-rat-12Apr23/sub-rat-12Apr23_ses-C_icephys.nwb: OK
+2026-12-25 14:15:10,788 [    INFO] [89/149] sub-rat-06Jun16/sub-rat-06Jun16_ses-D2_obj-1bema6o_icephys.nwb: OK
+2026-12-25 14:15:11,304 [    INFO] [90/149] sub-rat-11Apr24/sub-rat-11Apr24_ses-A_icephys.nwb: OK
+2026-12-25 14:15:12,003 [    INFO] [91/149] sub-rat-06Jun16/sub-rat-06Jun16_ses-D2_obj-klvb5m_icephys.nwb: OK
+2026-12-25 14:15:12,173 [    INFO] [92/149] sub-rat-11Apr24/sub-rat-11Apr24_ses-D_icephys.nwb: OK
+2026-12-25 14:15:12,228 [    INFO] [93/149] sub-rat-11Apr24/sub-rat-11Apr24_ses-B_icephys.nwb: OK
+2026-12-25 14:15:12,563 [    INFO] [94/149] sub-rat-15Aug16/sub-rat-15Aug16_ses-F_icephys.nwb: OK
+2026-12-25 14:15:15,703 [    INFO] [95/149] sub-rat-26Jul22/sub-rat-26Jul22_ses-C_icephys.nwb: OK
+2026-12-25 14:15:15,755 [    INFO] [96/149] sub-rat-26Jul22/sub-rat-26Jul22_ses-D_icephys.nwb: OK
+2026-12-25 14:15:16,064 [    INFO] [97/149] sub-rat-20Nov24/sub-rat-20Nov24_ses-E_icephys.nwb: OK
+2026-12-25 14:15:16,651 [    INFO] [98/149] sub-rat-09Sep25/sub-rat-09Sep25_ses-F_icephys.nwb: OK
+2026-12-25 14:15:16,660 [    INFO] [99/149] sub-rat-09Sep25/sub-rat-09Sep25_ses-B_icephys.nwb: OK
+2026-12-25 14:15:17,255 [    INFO] [100/149] sub-rat-13Dec24/sub-rat-13Dec24_ses-D_icephys.nwb: OK
+2026-12-25 14:15:17,565 [    INFO] [101/149] sub-rat-19Aug22/sub-rat-19Aug22_ses-D_icephys.nwb: OK
+2026-12-25 14:15:18,849 [    INFO] [102/149] sub-rat-29Mar23/sub-rat-29Mar23_ses-H_icephys.nwb: OK
+2026-12-25 14:15:18,896 [    INFO] [103/149] sub-rat-19Aug22/sub-rat-19Aug22_ses-G_icephys.nwb: OK
+2026-12-25 14:15:20,974 [    INFO] [104/149] sub-rat-29Mar23/sub-rat-29Mar23_ses-G_icephys.nwb: OK
+2026-12-25 14:15:20,976 [    INFO] [105/149] sub-rat-29Mar23/sub-rat-29Mar23_ses-C_icephys.nwb: OK
+2026-12-25 14:15:22,254 [    INFO] [106/149] sub-rat-08Dec22/sub-rat-08Dec22_ses-E_icephys.nwb: OK
+2026-12-25 14:15:22,481 [    INFO] [107/149] sub-rat-06Mar25/sub-rat-06Mar25_ses-G_icephys.nwb: OK
+2026-12-25 14:15:22,539 [    INFO] [108/149] sub-rat-15Jul14/sub-rat-15Jul14_ses-A_icephys.nwb: OK
+2026-12-25 14:15:23,682 [    INFO] [109/149] sub-rat-06Mar25/sub-rat-06Mar25_ses-C_icephys.nwb: OK
+2026-12-25 14:15:23,808 [    INFO] [110/149] sub-rat-07Jul22/sub-rat-07Jul22_ses-G_icephys.nwb: OK
+2026-12-25 14:15:24,013 [    INFO] [111/149] sub-rat-07Jul22/sub-rat-07Jul22_ses-F_icephys.nwb: OK
+2026-12-25 14:15:24,350 [    INFO] [112/149] sub-rat-29Aug25/sub-rat-29Aug25_ses-C_icephys.nwb: OK
+2026-12-25 14:15:24,746 [    INFO] [113/149] sub-rat-29Aug25/sub-rat-29Aug25_ses-B_icephys.nwb: OK
+2026-12-25 14:15:25,756 [    INFO] [114/149] sub-rat-15Aug22/sub-rat-15Aug22_ses-D_icephys.nwb: OK
+2026-12-25 14:15:25,799 [    INFO] [115/149] sub-rat-15Aug22/sub-rat-15Aug22_ses-B_icephys.nwb: OK
+2026-12-25 14:15:27,417 [    INFO] [116/149] sub-rat-09May22/sub-rat-09May22_ses-I_icephys.nwb: OK
+2026-12-25 14:15:30,074 [    INFO] [117/149] sub-rat-09May22/sub-rat-09May22_ses-H_icephys.nwb: OK
+2026-12-25 14:15:30,392 [    INFO] [118/149] sub-rat-12Dec24/sub-rat-12Dec24_ses-B_icephys.nwb: OK
+2026-12-25 14:15:30,867 [    INFO] [119/149] sub-rat-12Aug22/sub-rat-12Aug22_ses-B_icephys.nwb: OK
+2026-12-25 14:15:30,953 [    INFO] [120/149] sub-rat-30Oct17/sub-rat-30Oct17_ses-D_icephys.nwb: OK
+2026-12-25 14:15:30,977 [    INFO] [121/149] sub-rat-14Aug23/sub-rat-14Aug23_ses-E_icephys.nwb: OK
+2026-12-25 14:15:31,297 [    INFO] [122/149] sub-rat-12Aug22/sub-rat-12Aug22_ses-C_icephys.nwb: OK
+2026-12-25 14:15:31,669 [    INFO] [123/149] sub-rat-11May23/sub-rat-11May23_ses-E_icephys.nwb: OK
+2026-12-25 14:15:32,670 [    INFO] [124/149] sub-rat-17Apr23/sub-rat-17Apr23_ses-C_icephys.nwb: OK
+2026-12-25 14:15:33,811 [    INFO] [125/149] sub-rat-01Jun21/sub-rat-01Jun21_ses-F_icephys.nwb: OK
+2026-12-25 14:15:34,326 [    INFO] [126/149] sub-rat-31May23/sub-rat-31May23_ses-C_icephys.nwb: OK
+2026-12-25 14:15:34,595 [    INFO] [127/149] sub-rat-05Mar25/sub-rat-05Mar25_ses-A_icephys.nwb: OK
+2026-12-25 14:15:35,301 [    INFO] [128/149] sub-rat-31May23/sub-rat-31May23_ses-F_icephys.nwb: OK
+2026-12-25 14:15:35,718 [    INFO] [129/149] sub-rat-05Mar25/sub-rat-05Mar25_ses-B_icephys.nwb: OK
+2026-12-25 14:15:35,913 [    INFO] [130/149] sub-rat-15Aug23/sub-rat-15Aug23_ses-A_icephys.nwb: OK
+2026-12-25 14:15:36,239 [    INFO] [131/149] sub-rat-31May23/sub-rat-31May23_ses-D_icephys.nwb: OK
+2026-12-25 14:15:37,181 [    INFO] [132/149] sub-rat-15Aug23/sub-rat-15Aug23_ses-K_icephys.nwb: OK
+2026-12-25 14:15:37,592 [    INFO] [133/149] sub-rat-15Aug23/sub-rat-15Aug23_ses-E_icephys.nwb: OK
+2026-12-25 14:15:37,813 [    INFO] [134/149] sub-rat-01May23/sub-rat-01May23_ses-G_icephys.nwb: OK
+2026-12-25 14:15:41,303 [    INFO] [135/149] sub-rat-03May23/sub-rat-03May23_ses-A_icephys.nwb: OK
+2026-12-25 14:15:41,597 [    INFO] [136/149] sub-rat-03May23/sub-rat-03May23_ses-D_icephys.nwb: OK
+2026-12-25 14:15:41,809 [    INFO] [137/149] sub-rat-05May23/sub-rat-05May23_ses-I_icephys.nwb: OK
+2026-12-25 14:15:41,939 [    INFO] [138/149] sub-rat-05May23/sub-rat-05May23_ses-H_icephys.nwb: OK
+2026-12-25 14:15:42,561 [    INFO] [139/149] sub-rat-18Feb25/sub-rat-18Feb25_ses-A_icephys.nwb: OK
+2026-12-25 14:15:42,622 [    INFO] [140/149] sub-rat-31Oct17/sub-rat-31Oct17_ses-D_icephys.nwb: OK
+2026-12-25 14:15:43,067 [    INFO] [141/149] sub-rat-03May23/sub-rat-03May23_ses-C_icephys.nwb: OK
+2026-12-25 14:15:43,565 [    INFO] [142/149] sub-rat-18Feb25/sub-rat-18Feb25_ses-C_icephys.nwb: OK
+2026-12-25 14:15:44,445 [    INFO] [143/149] sub-rat-05Jul22/sub-rat-05Jul22_ses-E_icephys.nwb: OK
+2026-12-25 14:15:45,317 [    INFO] [144/149] sub-rat-04Mar25/sub-rat-04Mar25_ses-G_icephys.nwb: OK
+2026-12-25 14:15:45,914 [    INFO] [145/149] sub-rat-05Jul22/sub-rat-05Jul22_ses-B_icephys.nwb: OK
+2026-12-25 14:15:46,613 [    INFO] [146/149] sub-rat-09Aug23/sub-rat-09Aug23_ses-A_icephys.nwb: OK
+2026-12-25 14:15:46,669 [    INFO] [147/149] sub-rat-08Sep25/sub-rat-08Sep25_ses-G_icephys.nwb: OK
+2026-12-25 14:15:46,689 [    INFO] [148/149] sub-rat-08Jul22/sub-rat-08Jul22_ses-G_icephys.nwb: OK
+2026-12-25 14:15:46,930 [    INFO] [149/149] sub-rat-24Aug22/sub-rat-24Aug22_ses-D_icephys.nwb: OK
+2026-12-25 14:15:48,273 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 149
+By severity:
+  INFO: 149
+By validator:
+  dandi: 149
+By standard:
+  DANDI-LAYOUT: 149
+2026-12-25 14:15:48,274 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.13.51Z-4067.log
+2026-12-25 14:15:49,033 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.15.49Z-37643.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
